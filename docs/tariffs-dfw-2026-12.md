@@ -1,5 +1,7 @@
 # DFW residential energy tariffs, December 2026
 
+**Machine-readable, dated:** `docs/tariffs-dfw.json` (version 2) holds every rate as periods with effective-from and effective-to dates, including Oncor's January 2027 rate (Rider IS ends after December 2026). `tariffs-dfw-2026-12.json` is the earlier single-value version.
+
 Compiled 2026-12-07 for the home energy calculator. Every figure was read from the
 document cited unless it is marked *derived* (worked out here from cited figures) or
 *secondary*. "Tariff" means a rate on file with a regulator. "Typical" means a market or
