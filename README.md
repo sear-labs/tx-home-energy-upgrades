@@ -89,6 +89,13 @@ ResStock, Dallas County, gas-heated single-family. The monthly shape comes from 
 - **The default all-fuel shape is misleading here:** it shows winter savings of −11% to −22%, because the climate zone aggregate mixes in electrically heated homes.
 - Upgrade numbers belong to ResStock 2025 Release 1. Other releases number their packages differently, so every table carries `resstock_release`.
 
+## Web calculator export
+
+`python scripts/export_calculator.py` writes `results/web/calculator.json` for a static calculator page:
+- **Annual:** every Texas county × housing type × heating fuel × measure (12,580 rows), checked against `savings_table`. Counties with fewer than 30 dwellings use their climate zone (`scope`); `low_sample` marks a final sample under 30.
+- **Monthly:** 12-value arrays for the 16 NCTCOG counties, spread with the climate zone's all-fuel shape.
+- **Tariff defaults:** `docs/tariffs-dfw-2026-12.json` (Oncor, typical retail, Atmos Mid-Tex), each cited and dated.
+
 ## Data
 
 Downloads cache to `$TX_HOME_ENERGY_UPGRADES_CACHE` (default `~/.cache/tx-home-energy-upgrades`), about 40–80 MB per upgrade per state plus about 65 MB per shape file. Inputs are never modified.
