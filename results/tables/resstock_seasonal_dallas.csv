@@ -1,0 +1,10 @@
+measure,resstock_release,upgrade,heating_fuel,monthly_shape,n_samples,elec_kwh_baseline,resstock_annual,resstock_winter_djf,resstock_summer_jja
+weatherization,resstock_2025_r1_amy2018,15,Natural Gas,sample,1264,16973,-0.176,0.031,-0.268
+weatherization,resstock_2025_r1_amy2018,15,Natural Gas,climate_zone,1264,16973,-0.176,-0.218,-0.195
+weatherization,resstock_2025_r1_amy2018,15,all,climate_zone,2154,19250,-0.203,-0.243,-0.221
+air_sealing,resstock_2025_r1_amy2018,11,Natural Gas,sample,1187,16651,-0.061,-0.012,-0.09
+air_sealing,resstock_2025_r1_amy2018,11,Natural Gas,climate_zone,1187,16651,-0.061,-0.111,-0.046
+air_sealing,resstock_2025_r1_amy2018,11,all,climate_zone,2016,18962,-0.09,-0.138,-0.075
+attic_insulation,resstock_2025_r1_amy2018,12,Natural Gas,sample,916,17242,-0.034,-0.002,-0.048
+attic_insulation,resstock_2025_r1_amy2018,12,Natural Gas,climate_zone,916,17242,-0.034,-0.043,-0.033
+attic_insulation,resstock_2025_r1_amy2018,12,all,climate_zone,1602,19772,-0.043,-0.051,-0.042
