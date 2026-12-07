@@ -94,7 +94,7 @@ ResStock, Dallas County, gas-heated single-family. The monthly shape comes from 
 `python scripts/export_calculator.py` writes `results/web/calculator.json` for a static calculator page:
 - **Annual:** every Texas county × housing type × heating fuel × measure (12,580 rows), checked against `savings_table`. Counties with fewer than 30 dwellings use their climate zone (`scope`); `low_sample` marks a final sample under 30.
 - **Monthly:** 12-value arrays for the 16 NCTCOG counties, spread with the climate zone's all-fuel shape.
-- **Solar:** `python scripts/export_solar.py` writes `results/web/solar_nctcog.json`: PVWatts kWh per kW-DC by month for each NCTCOG county, and 6 kW examples (no battery or 13.5 kWh) against single-family loads before and after each measure.
+- **Solar:** `python scripts/export_solar.py` writes `results/web/solar_nctcog.json`: PVWatts kWh per kW-DC by month for each NCTCOG county, and 4, 6, 8 and 10 kW examples (no battery or 13.5 kWh) against single-family loads before and after each measure.
 - **Tariff defaults:** `docs/tariffs-dfw-2026-12.json` (Oncor, retail, Atmos Mid-Tex), each cited and dated. The default electricity price is EIA's Texas residential 12-month average, 16.0¢/kWh (Jones, 2026-12-07); the Power to Choose median, 13.0¢, is the "shopping around" option.
 
 ## Data

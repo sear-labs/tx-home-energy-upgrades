@@ -4,13 +4,13 @@ python scripts/export_solar.py  ->  results/web/solar_nctcog.json
 - pv_kwh_per_kw_month: NREL PVWatts v8 output per kW-DC by month at each
   county's internal point (Census gazetteer), fixed roof mount, 20 degree tilt,
   south-facing, 14% losses (PVWatts defaults otherwise).
-- examples: a 6 kW system against single-family detached homes, gas or
+- examples: 4, 6, 8 and 10 kW systems against single-family detached homes, gas or
   electric heat, with no upgrade or after each measure, with no battery or a
   13.5 kWh battery: PV output, energy used at home, export, and the
   self-consumption share. Loads are the engine's month-hour tables spread
   evenly over each month's days, so on-site use is somewhat overstated.
 
-Needs NREL_API_KEY (about 32 PVWatts calls; results are cached).
+Needs NREL_API_KEY (about 80 PVWatts calls; results are cached).
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ OUT = ROOT / "results" / "web" / "solar_nctcog.json"
 GAZ = ROOT / "data" / "raw" / "external" / "census" / "2023_Gaz_counties_national.txt"
 NCTCOG = ["085", "113", "121", "139", "143", "221", "231", "251", "257", "349", "363", "367", "397", "425", "439", "497"]
 MEASURES = ["weatherization", "heat_pump", "heat_pump_water_heater", "windows", "ev_level2"]
-KW, BATTERIES = 6.0, [0.0, 13.5]
+SIZES, BATTERIES = [4.0, 6.0, 8.0, 10.0], [0.0, 13.5]
 
 
 def main() -> None:
@@ -52,10 +52,10 @@ def main() -> None:
                 for upgrade, col in loads:
                     if upgrade == "none" and measure != MEASURES[0]:
                         continue                      # the no-upgrade load is the same for every measure
-                    for bat in BATTERIES:
-                        a = solar_table(mh, lat, lon, KW, battery_kwh=bat, load_column=col)["annual"].iloc[0]
+                    for kw, bat in [(k, b) for k in SIZES for b in BATTERIES]:
+                        a = solar_table(mh, lat, lon, kw, battery_kwh=bat, load_column=col)["annual"].iloc[0]
                         examples.append({"fips": r.GEOID, "housing": "single_family_detached", "fuel": fuel,
-                                         "upgrade": upgrade, "kw_dc": KW, "battery_kwh": bat,
+                                         "upgrade": upgrade, "kw_dc": kw, "battery_kwh": bat,
                                          "load_kwh": round(a.elec_kwh_baseline, 1), "pv_kwh": round(a.pv_kwh, 1),
                                          "used_on_site_kwh": round(a.used_on_site_kwh, 1),
                                          "export_kwh": round(a.export_kwh, 1),
@@ -70,7 +70,7 @@ def main() -> None:
         "battery": ("self-consumption: charges from solar surplus, discharges when solar falls short, never charges "
                     "from the grid, keeps 20% in reserve, 2-hour (kW = kWh / 2), 90% round trip"),
         "caveat": ("Loads are spread evenly over each month's days, so energy used at home is somewhat overstated. "
-                   "Exported energy earns only what the user's plan pays for it, often nothing in Texas."),
+                   "Exported energy earns only what your plan pays for it, often nothing in Texas."),
         "counties": counties,
         "examples": examples,
     }
