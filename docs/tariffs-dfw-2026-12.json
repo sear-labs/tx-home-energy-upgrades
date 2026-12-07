@@ -1,30 +1,32 @@
 {
- "note": "DFW residential tariff defaults for the home energy calculator. Users can override every value. All-in electricity prices already include delivery; delivery figures are only for energy-only plans. Gas prices are before franchise fees, taxes and the weather adjustment. Details: docs/tariffs-dfw-2026-12.md.",
+ "note": "DFW residential tariff defaults for the home energy calculator. Users can override every value. The default electricity price is EIA's Texas average (16.0 cents/kWh); all-in electricity prices already include delivery; delivery figures are only for energy-only plans. Gas prices are before franchise fees, taxes and the weather adjustment. Details: docs/tariffs-dfw-2026-12.md.",
  "compiled": "2026-12-07",
  "defaults": [
   {
-   "id": "elec_all_in_typical",
-   "label": "Electricity, all-in (typical new 12-month fixed plan)",
-   "value": 13.0,
-   "unit": "cents/kWh",
-   "kind": "typical",
-   "includes_delivery": true,
-   "use": "Default price per kWh saved. Already includes Oncor delivery: do not add elec_delivery_* to it.",
-   "source": "Power to Choose (PUCT) public plan export: median of 90 fixed-rate 12-month plans, Oncor area, EFL average price at 1,000 kWh",
-   "url": "http://www.powertochoose.org/en-us/Plan/ExportToCsv",
-   "as_of": "2026-12-07"
-  },
-  {
    "id": "elec_all_in_eia_texas",
-   "label": "Electricity, all-in (Texas residential average actually paid)",
+   "label": "Electricity, all-in: Texas residential average actually paid (default)",
    "value": 16.0,
    "unit": "cents/kWh",
    "kind": "typical",
    "includes_delivery": true,
-   "use": "Alternative to the default. Statewide (includes co-ops and municipal utilities); includes delivery.",
+   "use": "Default price per kWh saved (Jones, 2026-12-07: \"EIA average, 16\u00a2\"). Statewide, last 12 months; already includes delivery: do not add elec_delivery_* to it.",
    "source": "U.S. EIA, Electric Power Monthly Table 5.6.A and EIA-861M: Texas residential revenue / sales, Oct 2025-Sep 2026",
    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-   "as_of": "2026-09"
+   "as_of": "2026-09",
+   "default": true
+  },
+  {
+   "id": "elec_all_in_typical",
+   "label": "Electricity, all-in: what shopping around might get you (median fixed 12-month plan, Oncor area)",
+   "value": 13.0,
+   "unit": "cents/kWh",
+   "kind": "typical",
+   "includes_delivery": true,
+   "use": "Option, not the default. One-day snapshot of fixed 12-month plans at 1,000 kWh; already includes Oncor delivery.",
+   "source": "Power to Choose (PUCT) public plan export: median of 90 fixed-rate 12-month plans, Oncor area, EFL average price at 1,000 kWh",
+   "url": "http://www.powertochoose.org/en-us/Plan/ExportToCsv",
+   "as_of": "2026-12-07",
+   "default": false
   },
   {
    "id": "elec_delivery_fixed",
