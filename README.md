@@ -110,3 +110,8 @@ Deliberately committed: `results/tables/` (small validation outputs).
 ## Licence
 
 MIT. ResStock data: NREL, End-Use Load Profiles for the U.S. Building Stock, ResStock 2025 Release 1 (Open Energy Data Initiative).
+
+## Contributions
+
+Jones: Conceptualization, Methodology, Software, Formal analysis, Data curation, Validation, Writing – original draft, Supervision, Project administration.
+AI tools: Claude Opus 5.5 (Anthropic) — wrote the code, gathered and checked the data sources, ran the analysis and drafted the documentation; directed and reviewed by Jones.
