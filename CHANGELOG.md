@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The Green Warriors pilot's published electricity change is now in the repository (`results/tables/green_warriors_measured.csv`, README): the Final Impact Report's −10.0% and the SEAR Lab re-analysis's −12%, labelled. Seasonal figures stay local.
+
 ## 0.4.0 (2026-12-07)
 
 - `solar_table()`: rooftop PV from NREL PVWatts v8 netted hourly against the engine's load, with an optional self-consumption battery. Returns PV output, energy used on site, exports and grid purchases.

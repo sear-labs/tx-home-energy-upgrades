@@ -75,7 +75,15 @@ household_table(propane_cylinders(6), gasoline(miles_per_week=250, mpg=25))
 
 ## Seasonal savings, Dallas County
 
-`python scripts/validate_green_warriors.py` writes `results/tables/resstock_seasonal_dallas.csv`: ResStock's annual, winter and summer electricity change for weatherization measures in Dallas County single-family homes. It is the ResStock side of a comparison with measured pilot results. The pilot's own figures are kept out of this repository and compared locally.
+`python scripts/validate_green_warriors.py` writes `results/tables/resstock_seasonal_dallas.csv`: ResStock's annual, winter and summer electricity change for weatherization measures in Dallas County single-family homes. It also writes `results/tables/green_warriors_measured.csv`, the Green Warriors pilot's published electricity change, aggregates only. The two measures below come from the same South Dallas pilot but are not the same number, so both are kept and labelled.
+
+| Measured (Green Warriors pilot) | Homes | Period | Weather-normalized | Electricity |
+|---|---:|---|---|---:|
+| [Final Impact Report](https://cityofdallas.legistar.com/View.ashx?M=AO&ID=177819&GUID=48f9c314-f9c1-4438-8ee0-1d333438bc29&N=UHJlc2VudGF0aW9uIGE6IEdyZWVuIFdhcnJpb3JzIFJlcG9ydA%3d%3d&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C) (April 2026), p. 2 and Table 3 | 7 | Jan–Sep 2024 vs Jan–Sep 2025 | no | −10.0% |
+| Same, two outlier homes left out | 5 | same | no | −7.3% |
+| SEAR Lab re-analysis, NTXCEG talk (14 Nov 2026) | 6 occupied | full year before vs after | yes | −12% |
+
+The report is the City of Dallas's posted copy (Environmental Commission, 10 June 2026); page and table numbers are from the April 2026 report and have not been checked against the City's copy. The report's figure covers nine months and is not adjusted for weather; 2025 was about 2 °F cooler. The re-analysis figure is the average of the six homes' own weather-normalized changes, not their combined kWh (a 2026-12-13 rebuild of the analysis gives −9.5% to −12.2% by weather year). Winter and summer figures are not published here yet.
 
 ResStock, Dallas County, gas-heated single-family. The monthly shape comes from 30 of the county's own gas-heated dwellings (`shape="sample"`):
 
@@ -110,3 +118,8 @@ Deliberately committed: `results/tables/` (small validation outputs).
 ## Licence
 
 MIT. ResStock data: NREL, End-Use Load Profiles for the U.S. Building Stock, ResStock 2025 Release 1 (Open Energy Data Initiative).
+
+## Contributions
+
+Jones: Conceptualization, Methodology, Software, Formal analysis, Data curation, Validation, Resources, Writing – original draft, Writing – review & editing, Supervision, Project administration.
+AI tools: Claude Opus 5.5 (Anthropic) — wrote the code, gathered and checked the data sources, ran the analysis and drafted the documentation; directed and reviewed by Jones.
