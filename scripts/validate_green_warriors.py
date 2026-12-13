@@ -45,8 +45,8 @@ MEASURED = [
      "source": TALK_SEASONAL},
     {"figure": "reanalysis_summer_jja", "elec_change": 0.10, "homes": 6,
      "period": "Jun-Aug, before vs after", "weather_normalized": True,
-     "metric": POOLED + ". The 2026-12-13 rebuild gives +5% to +12.5% by weather year. Likely more cooling in a "
-               "hotter after-period summer that the model does not fully remove; uncertain",
+     "metric": POOLED + ". The 2026-12-13 rebuild gives +5% to +12.5% by weather year. The summer increase is not "
+               "explained by the data; treat it as uncertain",
      "source": TALK_SEASONAL},
 ]
 
