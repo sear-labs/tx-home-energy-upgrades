@@ -11,3 +11,4 @@ not say who decided.
 2026-12-07 — Hold back the Green Warriors pilot's figures, aggregates included, from this repository; republished with fresh history to drop them from old commits — reason not recorded; decided before the repository went public — Jones
 2026-12-07 — Default electricity price is EIA's Texas residential 12-month average, 16.0 ¢/kWh; the Power to Choose median, 13.0 ¢, is the "shopping around" option — reason not recorded — Jones
 2026-12-07 — Repository made public — reason not recorded — Jones
+2026-12-13 — Project type: PI-led; Jones is first author — the tools are the PI's idea, carried through by the PI with AI tools — Jones
