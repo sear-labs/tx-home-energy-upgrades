@@ -79,11 +79,11 @@ household_table(propane_cylinders(6), gasoline(miles_per_week=250, mpg=25))
 
 | Measured (Green Warriors pilot) | Homes | Period | Weather-normalized | Electricity |
 |---|---:|---|---|---:|
-| Final Impact Report (April 2026), p. 2 and Table 3 | 7 | Jan–Sep 2024 vs Jan–Sep 2025 | no | −10.0% |
+| [Final Impact Report](https://cityofdallas.legistar.com/View.ashx?M=AO&ID=177819&GUID=48f9c314-f9c1-4438-8ee0-1d333438bc29&N=UHJlc2VudGF0aW9uIGE6IEdyZWVuIFdhcnJpb3JzIFJlcG9ydA%3d%3d&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C) (April 2026), p. 2 and Table 3 | 7 | Jan–Sep 2024 vs Jan–Sep 2025 | no | −10.0% |
 | Same, two outlier homes left out | 5 | same | no | −7.3% |
 | SEAR Lab re-analysis, NTXCEG talk (14 Nov 2026) | 6 occupied | full year before vs after | yes | −12% |
 
-The report's figure covers nine months and is not adjusted for weather; 2025 was about 2 °F cooler. The re-analysis figure is the average of the six homes' own weather-normalized changes, not their combined kWh (a 2026-12-13 rebuild of the analysis gives −9.5% to −12.2% by weather year). Winter and summer figures are not published here yet.
+The report is the City of Dallas's posted copy (Environmental Commission, 10 June 2026); page and table numbers are from the April 2026 report and have not been checked against the City's copy. The report's figure covers nine months and is not adjusted for weather; 2025 was about 2 °F cooler. The re-analysis figure is the average of the six homes' own weather-normalized changes, not their combined kWh (a 2026-12-13 rebuild of the analysis gives −9.5% to −12.2% by weather year). Winter and summer figures are not published here yet.
 
 ResStock, Dallas County, gas-heated single-family. The monthly shape comes from 30 of the county's own gas-heated dwellings (`shape="sample"`):
 

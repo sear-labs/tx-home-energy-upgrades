@@ -21,7 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "results" / "tables"
 LOCAL = ROOT / "data" / "raw" / "green_warriors_aggregates.json"
 
-REPORT = ("Green Warriors 2024 — South Dallas Weatherization Proof of Concept Pilot: Final Impact Report. SEAR Lab, UT Arlington, for the City of Dallas Office of Environmental Quality and Sustainability, with Green Warriors and Southern Dallas Progress CDC; April 2026")
+REPORT = ("Green Warriors 2024 — South Dallas Weatherization Proof of Concept Pilot: Final Impact Report. SEAR Lab, UT Arlington, for the City of Dallas Office of Environmental Quality and Sustainability, with Green Warriors and Southern Dallas Progress CDC; April 2026. Posted by the City of Dallas with the "
+          "Environmental Commission meeting of 10 June 2026 (" + "https://cityofdallas.legistar.com/View.ashx?M=AO&ID=177819&GUID=48f9c314-f9c1-4438-8ee0-1d333438bc29&N=UHJlc2VudGF0aW9uIGE6IEdyZWVuIFdhcnJpb3JzIFJlcG9ydA%3d%3d&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C" + "); page numbers are the April 2026 report's")
 TALK = "SEAR Lab re-analysis, presented at NTXCEG, 14 Nov 2026 (GW scaling talk, slide 9)"
 
 # The pilot's measured electricity change, as published. Two different measures of the same pilot:
