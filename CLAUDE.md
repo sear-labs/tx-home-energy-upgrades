@@ -31,9 +31,11 @@ from energy charges. Keep this contract stable: SemVer, CHANGELOG.
   2026-12-07 holdback. Carry the report's −10.0% (7 homes, Jan–Sep year over year,
   not weather-normalized) and the re-analysis's −12% (6 homes, full year,
   weather-normalized) side by side, labelled; never call 12% the report's figure.
-  The winter −32% / summer +10% stay in gitignored
-  `data/raw/green_warriors_aggregates.json` until Jones confirms them (their
-  analysis script is lost). Figures and citations came from the Green Warriors chat.
+  The winter −32% / summer +10% are published too (Jones, 2026-12-13, "Yes",
+  relayed by the Green Warriors chat). They are POOLED six-home kWh, unlike the
+  per-home −12%; keep the note that one all-electric home drives the winter drop
+  and that the summer rise is uncertain. Figures and citations came from the
+  Green Warriors chat.
 
 **Four-axes answers (standard Part 2c):** actively developed, one writer
 for now, not in a syncing folder, published to `sear-labs` (public since 2026-12-07, fresh history).
