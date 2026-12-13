@@ -75,7 +75,15 @@ household_table(propane_cylinders(6), gasoline(miles_per_week=250, mpg=25))
 
 ## Seasonal savings, Dallas County
 
-`python scripts/validate_green_warriors.py` writes `results/tables/resstock_seasonal_dallas.csv`: ResStock's annual, winter and summer electricity change for weatherization measures in Dallas County single-family homes. It is the ResStock side of a comparison with measured pilot results. The pilot's own figures are kept out of this repository and compared locally.
+`python scripts/validate_green_warriors.py` writes `results/tables/resstock_seasonal_dallas.csv`: ResStock's annual, winter and summer electricity change for weatherization measures in Dallas County single-family homes. It also writes `results/tables/green_warriors_measured.csv`, the Green Warriors pilot's published electricity change, aggregates only. The two measures below come from the same South Dallas pilot but are not the same number, so both are kept and labelled.
+
+| Measured (Green Warriors pilot) | Homes | Period | Weather-normalized | Electricity |
+|---|---:|---|---|---:|
+| Final Impact Report (April 2026), p. 2 and Table 3 | 7 | Jan–Sep 2024 vs Jan–Sep 2025 | no | −10.0% |
+| Same, two outlier homes left out | 5 | same | no | −7.3% |
+| SEAR Lab re-analysis, NTXCEG talk (14 Nov 2026) | 6 occupied | full year before vs after | yes | −12% |
+
+The report's figure covers nine months and is not adjusted for weather; 2025 was about 2 °F cooler. The re-analysis is the six homes' combined kWh; their mean per-home change is 8.0% (the `green_warriors_2024` prior in `bldg-energy-upgrade-pilots`). Winter and summer figures are not published here yet.
 
 ResStock, Dallas County, gas-heated single-family. The monthly shape comes from 30 of the county's own gas-heated dwellings (`shape="sample"`):
 

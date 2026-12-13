@@ -26,9 +26,14 @@ from energy charges. Keep this contract stable: SemVer, CHANGELOG.
 - The Green Warriors pilot is "the Green Warriors pilot (City of Dallas OEQS
   sponsor, Southern Dallas Progress CDC delivery partner)". Use only its
   published aggregates, never household data.
-- **No pilot figures in this repo, aggregates included** (Jones, 2026-12-07,
-  before going public). They live in gitignored `data/raw/green_warriors_aggregates.json`.
-  The repo was republished with fresh history to drop them from old commits.
+- **The pilot's published aggregates may be committed** (Jones, 2026-12-13: the
+  report is public now; "be sure to get the right ones from GW"). This reverses the
+  2026-12-07 holdback. Carry the report's −10.0% (7 homes, Jan–Sep year over year,
+  not weather-normalized) and the re-analysis's −12% (6 homes, full year,
+  weather-normalized) side by side, labelled; never call 12% the report's figure.
+  The winter −32% / summer +10% stay in gitignored
+  `data/raw/green_warriors_aggregates.json` until Jones confirms them (their
+  analysis script is lost). Figures and citations came from the Green Warriors chat.
 
 **Four-axes answers (standard Part 2c):** actively developed, one writer
 for now, not in a syncing folder, published to `sear-labs` (public since 2026-12-07, fresh history).

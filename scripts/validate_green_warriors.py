@@ -1,11 +1,13 @@
 """ResStock's seasonal electricity savings for weatherization in Dallas
 County single-family homes, for comparison with measured pilot results.
 
-Writes results/tables/resstock_seasonal_dallas.csv (ResStock only; committed).
+Writes results/tables/resstock_seasonal_dallas.csv (ResStock) and
+results/tables/green_warriors_measured.csv (the pilot's published annual
+figures, aggregates only; the holdback was lifted by Jones on 2026-12-13).
 
-Pilot figures are never committed (Jones, 2026-12-07). If a local, gitignored
-data/raw/green_warriors_aggregates.json exists ({"annual", "winter_djf",
-"summer_jja"} as fractional changes), the comparison is also written to
+The winter and summer figures are not yet confirmed for publication. If a local,
+gitignored data/raw/green_warriors_aggregates.json exists ({"winter_djf",
+"summer_jja"} as fractional changes), the seasonal comparison is written to
 data/processed/validation_green_warriors.csv, which is gitignored too.
 """
 import json
@@ -18,6 +20,25 @@ from tx_home_energy_upgrades import savings_table
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "results" / "tables"
 LOCAL = ROOT / "data" / "raw" / "green_warriors_aggregates.json"
+
+REPORT = ("Green Warriors 2024 — South Dallas Weatherization Proof of Concept Pilot: Final Impact Report. SEAR Lab, UT Arlington, for the City of Dallas Office of Environmental Quality and Sustainability, with Green Warriors and Southern Dallas Progress CDC; April 2026")
+TALK = "SEAR Lab re-analysis, presented at NTXCEG, 14 Nov 2026 (GW scaling talk, slide 9)"
+
+# The pilot's measured electricity change, as published. Two different measures of the same pilot:
+# keep both, labelled; never present the re-analysis as the report's figure.
+MEASURED = [
+    {"figure": "report", "elec_change": -0.100, "homes": 7,
+     "period": "Jan-Sep 2024 vs Jan-Sep 2025 (9 months)", "weather_normalized": False,
+     "metric": "change in the homes' total kWh (61,922 to 55,756)", "source": REPORT + ", p. 2 and Table 3"},
+    {"figure": "report_excluding_two_outliers", "elec_change": -0.073, "homes": 5,
+     "period": "Jan-Sep 2024 vs Jan-Sep 2025 (9 months)", "weather_normalized": False,
+     "metric": "change in the homes' total kWh (52,566 to 48,722); one likely vacant home and one at +18% left out",
+     "source": REPORT + ", Table 3"},
+    {"figure": "reanalysis", "elec_change": -0.12, "homes": 6,
+     "period": "Aug 2023-Jul 2024 vs Nov 2024-Oct 2025 (full years)", "weather_normalized": True,
+     "metric": "change in the six occupied homes' combined kWh, each fitted to DFW weather",
+     "source": TALK},
+]
 
 
 def main() -> pd.DataFrame:
@@ -43,9 +64,10 @@ def main() -> pd.DataFrame:
     OUT.mkdir(parents=True, exist_ok=True)
     t.to_csv(OUT / "resstock_seasonal_dallas.csv", index=False)
     print(t.to_string(index=False))
+    pd.DataFrame(MEASURED).to_csv(OUT / "green_warriors_measured.csv", index=False)
     if LOCAL.exists():
         m = json.loads(LOCAL.read_text())
-        v = t.assign(**{f"measured_{k}": m[k] for k in ("annual", "winter_djf", "summer_jja")})
+        v = t.assign(**{f"measured_{k}": m[k] for k in ("winter_djf", "summer_jja")})
         (ROOT / "data" / "processed").mkdir(parents=True, exist_ok=True)
         v.to_csv(ROOT / "data" / "processed" / "validation_green_warriors.csv", index=False)
         print("comparison written to data/processed/ (local only)")
