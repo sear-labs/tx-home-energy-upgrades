@@ -13,3 +13,4 @@ not say who decided.
 2026-12-07 — Repository made public — reason not recorded — Jones
 2026-12-13 — Project type: PI-led; Jones is first author — the tools are the PI's idea, carried through by the PI with AI tools — Jones
 2026-12-13 — Reverses 2026-12-07: the Green Warriors pilot's published aggregates go in the repository: the Final Impact Report's −10.0% (7 homes, Jan–Sep year over year, not weather-normalized) and the re-analysis's −12% (6 homes, full year, weather-normalized), labelled side by side; the winter and summer figures wait for Jones's confirmation — the report is public now — Jones
+2026-12-13 — The Green Warriors winter −32% and summer +10% (six homes pooled, from the NTXCEG talk) go in the repository, labelled as pooled and with the note that one all-electric home drives the winter drop — reason not recorded; asked by the Green Warriors chat, answered "Yes" — Jones

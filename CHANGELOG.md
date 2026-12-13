@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- The Green Warriors pilot's published electricity change is now in the repository (`results/tables/green_warriors_measured.csv`, README): the Final Impact Report's −10.0% and the SEAR Lab re-analysis's −12%, labelled. Seasonal figures stay local.
+- The Green Warriors pilot's published electricity change is now in the repository (`results/tables/green_warriors_measured.csv`, README): the Final Impact Report's −10.0% and the SEAR Lab re-analysis's −12%, labelled; and the talk's winter −32% and summer +10% (six homes pooled), with the note that one all-electric home drives the winter drop.
 
 ## 0.4.0 (2026-12-07)
 
