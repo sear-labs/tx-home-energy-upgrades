@@ -83,7 +83,7 @@ household_table(propane_cylinders(6), gasoline(miles_per_week=250, mpg=25))
 | Same, two outlier homes left out | 5 | same | no | −7.3% |
 | SEAR Lab re-analysis, NTXCEG talk (14 Nov 2026) | 6 occupied | full year before vs after | yes | −12% |
 
-The report's figure covers nine months and is not adjusted for weather; 2025 was about 2 °F cooler. The re-analysis is the six homes' combined kWh; their mean per-home change is 8.0% (the `green_warriors_2024` prior in `bldg-energy-upgrade-pilots`). Winter and summer figures are not published here yet.
+The report's figure covers nine months and is not adjusted for weather; 2025 was about 2 °F cooler. The re-analysis figure is the average of the six homes' own weather-normalized changes, not their combined kWh (a 2026-12-13 rebuild of the analysis gives −9.5% to −12.2% by weather year). Winter and summer figures are not published here yet.
 
 ResStock, Dallas County, gas-heated single-family. The monthly shape comes from 30 of the county's own gas-heated dwellings (`shape="sample"`):
 

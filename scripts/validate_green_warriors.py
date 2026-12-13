@@ -36,7 +36,7 @@ MEASURED = [
      "source": REPORT + ", Table 3"},
     {"figure": "reanalysis", "elec_change": -0.12, "homes": 6,
      "period": "Aug 2023-Jul 2024 vs Nov 2024-Oct 2025 (full years)", "weather_normalized": True,
-     "metric": "change in the six occupied homes' combined kWh, each fitted to DFW weather",
+     "metric": "mean of the six occupied homes' own percentage changes, each home fitted to DFW weather",
      "source": TALK},
 ]
 
